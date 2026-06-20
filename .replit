@@ -1,0 +1,71 @@
+modules = ["nodejs-20"]
+[nix]
+channel = "stable-25_05"
+
+[agent]
+expertMode = true
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Start application"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Backend API"
+
+[[workflows.workflow]]
+name = "Start application"
+author = "agent"
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "node frontend/proxy.cjs & cd frontend && npm run dev"
+waitForPort = 5000
+
+[[workflows.workflow]]
+name = "Backend API"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash backend/start.sh"
+waitForPort = 8787
+
+[workflows.workflow.metadata]
+outputType = "console"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[[ports]]
+localPort = 8787
+externalPort = 3001
+
+[userenv]
+
+[userenv.shared]
+SUPABASE_URL = "https://klvceioawopljarpujnp.supabase.co"
+VITE_SUPABASE_URL = "https://klvceioawopljarpujnp.supabase.co"
+NODE_ENV = "development"
+PORT = "8787"
+JWT_SECRET = "mand0ubak_jwt_secret_123456789"
+APP_URL = "http://localhost:3000"
+API_URL = "http://localhost:8787"
+VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtsdmNlaW9hd29wbGphcnB1am5wIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE2ODU0MzMsImV4cCI6MjA5NzI2MTQzM30.pZz6FYVFAO106U-rmYzgy5LXoJinpfzr-oB6kyLTFLk"
+SUPABASE_SERVICE_ROLE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtsdmNlaW9hd29wbGphcnB1am5wIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4MTY4NTQzMywiZXhwIjoyMDk3MjYxNDMzfQ.61NH4sHeNQIBqrsTezV0RfvBjk3XZG5njjYQOca3KKs"

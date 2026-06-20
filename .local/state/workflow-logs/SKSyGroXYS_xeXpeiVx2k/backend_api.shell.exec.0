@@ -1,0 +1,132 @@
+[1G[0K⠙[1G[0K
+🚀 مندوبك API يشتغل على: http://localhost:8787
+📦 Endpoints:
+  GET  /api/pricing/calculate
+  POST /api/orders
+  GET  /api/orders/pending
+  POST /api/orders/:id/accept
+  POST /api/couriers/register
+  POST /api/upload-id
+  GET  /api/admin/dashboard
+<-- POST /api/auth/auto-confirm
+--> POST /api/auth/auto-confirm [32m200[0m 531ms
+<-- POST /api/auth/sync-email-user
+--> POST /api/auth/sync-email-user [32m200[0m 935ms
+[Resend] Email sent: 26831bd8-0e60-47d2-b83c-39c5ae2efe6a
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 152ms
+<-- GET /api/upload/view?key=product%2Fcmqipj0900003p0211jai8h1h%2F1781871935700.png
+--> GET /api/upload/view?key=product%2Fcmqipj0900003p0211jai8h1h%2F1781871935700.png [33m404[0m 8ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 176ms
+<-- GET /api/pricing/calculate?pickupLat=30.0444&pickupLng=31.2357&deliveryLat=30.0574&deliveryLng=31.2228&numShops=1&type=SHOPPING
+--> GET /api/pricing/calculate?pickupLat=30.0444&pickupLng=31.2357&deliveryLat=30.0574&deliveryLng=31.2228&numShops=1&type=SHOPPING [33m404[0m 541ms
+<-- POST /api/orders
+--> POST /api/orders [33m400[0m 136ms
+<-- GET /api/upload/view?key=product%2Fcmqipj0900003p0211jai8h1h%2F1781871935700.png
+--> GET /api/upload/view?key=product%2Fcmqipj0900003p0211jai8h1h%2F1781871935700.png [33m404[0m 2ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 171ms
+<-- GET /api/pricing/calculate?pickupLat=30.0444&pickupLng=31.2357&deliveryLat=30.0574&deliveryLng=31.2228&numShops=1&type=SHOPPING
+--> GET /api/pricing/calculate?pickupLat=30.0444&pickupLng=31.2357&deliveryLat=30.0574&deliveryLng=31.2228&numShops=1&type=SHOPPING [33m404[0m 528ms
+<-- POST /api/orders
+--> POST /api/orders [33m400[0m 132ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 383ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 246ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 168ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 134ms
+<-- POST /api/auth/login
+--> POST /api/auth/login [33m401[0m 283ms
+<-- POST /api/auth/login
+--> POST /api/auth/login [33m401[0m 206ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 129ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 408ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 182ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 188ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 394ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 388ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 373ms
+<-- POST /api/auth/create-admin
+--> POST /api/auth/create-admin [32m201[0m 508ms
+<-- POST /api/auth/login
+--> POST /api/auth/login [32m200[0m 211ms
+<-- GET /api/admin/dashboard
+<-- GET /api/notifications
+<-- GET /api/admin/security-alerts
+--> GET /api/admin/security-alerts [32m200[0m 170ms
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 173ms
+--> GET /api/admin/dashboard [32m200[0m 367ms
+<-- GET /api/admin/security-alerts
+--> GET /api/admin/security-alerts [32m200[0m 131ms
+<-- GET /api/admin/dashboard
+--> GET /api/admin/dashboard [32m200[0m 145ms
+<-- GET /api/admin/couriers
+--> GET /api/admin/couriers [32m200[0m 169ms
+<-- GET /api/admin/couriers
+--> GET /api/admin/couriers [32m200[0m 130ms
+<-- GET /api/admin/orders?page=1
+--> GET /api/admin/orders?page=1 [32m200[0m 147ms
+<-- GET /api/admin/orders?page=1
+--> GET /api/admin/orders?page=1 [32m200[0m 138ms
+<-- GET /api/admin/dashboard
+<-- GET /api/admin/security-alerts
+--> GET /api/admin/dashboard [32m200[0m 175ms
+<-- GET /api/admin/dashboard
+--> GET /api/admin/security-alerts [32m200[0m 364ms
+--> GET /api/admin/dashboard [32m200[0m 145ms
+<-- GET /api/admin/security-alerts
+--> GET /api/admin/security-alerts [32m200[0m 125ms
+<-- GET /api/admin/orders?page=1
+--> GET /api/admin/orders?page=1 [32m200[0m 141ms
+<-- GET /api/admin/orders?page=1
+--> GET /api/admin/orders?page=1 [32m200[0m 130ms
+<-- GET /api/admin/clients
+--> GET /api/admin/clients [32m200[0m 140ms
+<-- GET /api/admin/clients
+--> GET /api/admin/clients [32m200[0m 126ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 171ms
+<-- GET /api/upload/view?key=product%2Fcmqipj0900003p0211jai8h1h%2F1781871935700.png
+--> GET /api/upload/view?key=product%2Fcmqipj0900003p0211jai8h1h%2F1781871935700.png [33m404[0m 0ms
+<-- POST /api/auth/sync-email-user
+--> POST /api/auth/sync-email-user [32m200[0m 536ms
+[Resend] Email sent: fdefc42b-561b-4b8f-89e3-b04ccd0a6fdc
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 136ms
+<-- GET /api/upload/view?key=product%2Fcmqipj0900003p0211jai8h1h%2F1781871935700.png
+--> GET /api/upload/view?key=product%2Fcmqipj0900003p0211jai8h1h%2F1781871935700.png [33m404[0m 1ms
+<-- GET /api/pricing/calculate?pickupLat=30.0444&pickupLng=31.2357&deliveryLat=30.0574&deliveryLng=31.2228&numShops=1&type=SHOPPING
+--> GET /api/pricing/calculate?pickupLat=30.0444&pickupLng=31.2357&deliveryLat=30.0574&deliveryLng=31.2228&numShops=1&type=SHOPPING [33m404[0m 291ms
+<-- GET /api/notifications
+[notifications] table error (likely not created yet): PGRST205 Could not find the table 'public.notifications' in the schema cache
+--> GET /api/notifications [32m200[0m 124ms
+<-- POST /api/orders
+--> POST /api/orders [33m400[0m 145ms
